@@ -8,7 +8,7 @@ import net.serenitybdd.annotations.DefaultUrl;
 import net.thucydides.core.pages.PageObject;
 
 
-@DefaultUrl("https://lambdatest.github.io/sample-todo-app/")
+@DefaultUrl("https://www.testmuai.com/selenium-playground/todo-app/")
 public class TodoApp extends PageObject {
     @FindBy(name = "li1")
     WebElementFacade element1;
@@ -18,7 +18,7 @@ public class TodoApp extends PageObject {
     WebElementFacade inputBox;
     @FindBy(id = "addbutton")
     WebElementFacade addButton;
-    @FindBy(xpath = "/html/body/div/div/div/ul/li[6]/span")
+    @FindBy(xpath = "(//li[contains(@class,'todo-item')])[6]/span")
     WebElementFacade newElement;
 
     public void clickOn() {
